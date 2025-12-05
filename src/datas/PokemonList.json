@@ -1,0 +1,6 @@
+[
+	{ "name": "Pikachu", "type" : "Electrique" },
+	{"name": "bulbizarre", "type" : "plante" },
+	{"name" : "salameche", "type" : "feu" },
+	{"name" : "carapuce", "type" : "eau" } 
+]
